@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#e8dff5;
+    padding:40px;
+}
+
+.portfolio-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.page{
+    width:250px;
+    height:380px;
+    background:white;
+    border:1px solid #ddd;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+
+
+.cover{
+    display:flex;
+}
+
+.vertical-title{
+    width:50px;
+    background:#6a1b9a;
+    color:white;
+    writing-mode:vertical-rl;
+    transform:rotate(180deg);
+    text-align:center;
+    padding:15px 0;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.profile-card{
+    flex:1;
+    text-align:center;
+    padding:25px 15px;
+}
+
+.profile-card img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.profile-card h2{
+    color:#6a1b9a;
+    margin-bottom:8px;
+}
+
+.contact{
+    background:#6a1b9a;
+    color:white;
+    margin-top:20px;
+    padding:10px;
+    border-radius:8px;
+    font-size:12px;
+}
+
+
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+}
+
+.header h2{
+    color:#6a1b9a;
+}
+
+.circle{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+}
+
+.yellow{
+    background:#ffd600;
+}
+
+.purple{
+    background:#6a1b9a;
+}
+
+section{
+    padding:15px;
+}
+
+section h3{
+    color:#6a1b9a;
+    margin-bottom:8px;
+}
+
+section p{
+    font-size:13px;
+    color:#555;
+    margin-bottom:5px;
+}
+
+.skill{
+    background:#6a1b9a;
+    color:white;
+    padding:6px;
+    margin-bottom:6px;
+    border-radius:4px;
+}
+
+
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    padding:15px;
+}
+
+.box{
+    height:80px;
+    background:#ececec;
+    border:2px solid #6a1b9a;
+}
+
+
+.back{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.back h2{
+    color:#6a1b9a;
+    margin-bottom:20px;
+}
+
+.contact-box{
+    width:80%;
+    background:#6a1b9a;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+}
+
+.contact-box h3{
+    margin-bottom:10px;
+}
